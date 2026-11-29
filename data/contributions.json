@@ -1,49 +1,14 @@
 {
   "username": "sruj08",
-  "total_contributions": 304,
-  "current_streak": 75,
-  "longest_streak": 75,
+  "total_contributions": 306,
+  "current_streak": 76,
+  "longest_streak": 76,
   "best_day": {
     "date": "2026-11-22",
     "count": 8
   },
-  "updated_at": "2026-11-28 15:38:12 UTC",
+  "updated_at": "2026-11-29 15:39:32 UTC",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1861,6 +1826,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
