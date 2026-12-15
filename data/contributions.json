@@ -1,13 +1,13 @@
 {
   "username": "sruj08",
-  "total_contributions": 332,
-  "current_streak": 90,
-  "longest_streak": 90,
+  "total_contributions": 334,
+  "current_streak": 0,
+  "longest_streak": 91,
   "best_day": {
     "date": "2026-11-22",
     "count": 8
   },
-  "updated_at": "2026-12-13 21:50:13 UTC",
+  "updated_at": "2026-12-15 01:59:34 UTC",
   "days": [
     {
       "date": "2025-12-14",
@@ -1831,6 +1831,16 @@
     },
     {
       "date": "2026-12-13",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
